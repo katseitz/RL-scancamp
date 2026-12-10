@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """
 This experiment was created using PsychoPy3 Experiment Builder (v2025.1.1),
-    on Thu Dec 10 13:45:31 2026
+    on Thu Dec 10 13:50:52 2026
 If you publish work using this script the most relevant publication is:
 
     Peirce J, Gray JR, Simpson S, MacAskill M, Höchenberger R, Sogo H, Kastman E, Lindeløv JK. (2019) 
@@ -578,11 +578,11 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
                         "left", "left", "left", "right", "right", "left", 
                         "right", "left", "left"]
     else:
-        leftKey = "2"
-        rightKey = "3"
-        responseKeys = dict(left = '2', right = '3')
-        allowedKeys = ['2','3']
-        PracCorrect = ["2", "2", "3", "3", "2", "3", "2", "2", "2", "3", "3", "2", "3", "2", "2"]
+        leftKey = "1"
+        rightKey = "2"
+        responseKeys = dict(left = '1', right = '2')
+        allowedKeys = ['1','2']
+        PracCorrect = ["1", "1", "2", "2", "1", "2", "1", "1", "1", "2", "2", "1", "2", "1", "1"]
     
     
     
@@ -5981,7 +5981,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
                 win.callOnFlip(scannerTriggerKey.clock.reset)  # t=0 on next screen flip
                 win.callOnFlip(scannerTriggerKey.clearEvents, eventType='keyboard')  # clear events on next screen flip
             if scannerTriggerKey.status == STARTED and not waitOnFlip:
-                theseKeys = scannerTriggerKey.getKeys(keyList=['t'], ignoreKeys=["escape"], waitRelease=False)
+                theseKeys = scannerTriggerKey.getKeys(keyList=['5'], ignoreKeys=["escape"], waitRelease=False)
                 _scannerTriggerKey_allKeys.extend(theseKeys)
                 if len(_scannerTriggerKey_allKeys):
                     scannerTriggerKey.keys = _scannerTriggerKey_allKeys[-1].name  # just the last key pressed
