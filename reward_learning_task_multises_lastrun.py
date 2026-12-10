@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """
 This experiment was created using PsychoPy3 Experiment Builder (v2025.1.1),
-    on Thu Oct 29 10:48:31 2026
+    on Thu Dec 10 13:45:31 2026
 If you publish work using this script the most relevant publication is:
 
     Peirce J, Gray JR, Simpson S, MacAskill M, Höchenberger R, Sogo H, Kastman E, Lindeløv JK. (2019) 
@@ -48,7 +48,7 @@ runAtExit = []
 # information about this experiment
 expInfo = {
     'participant': ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "OS-1", "OS-2", "OS-3", "OS-4", "OS-5", "OS-6", "OS-7", "OS-8", "pilot-1"],
-    'session': ["ses-1", "ses-2", "ses-3", "ses-4", "ses-5", "ses-6", "ses-7", "ses-8"],
+    'session': ["ses-1", "ses-2", "ses-3", "ses-4", "ses-5", "ses-6", "ses-7", "ses-8", "ses-9"],
     'startFromRun': ["1", "2"],
     'mode': ["scan", "orientation", "pilot"],
     'practice': ["no", "yes"],
@@ -1090,6 +1090,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
     if(not("pilot" in expInfo["participant"]) and not("OS" in expInfo["participant"])):
         sets = pd.read_csv("stimuli_sets/which_set.csv")
         imgSet = sets.loc[sets['Participant'] == int(expInfo["participant"]), expInfo["session"]].values[0]
+        print("Image set is: " +imgSet)
         
     else:    
         if("pilot" in expInfo["participant"]):
